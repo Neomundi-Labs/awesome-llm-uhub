@@ -862,6 +862,7 @@ A curated list of awesome LLM frameworks, libraries and software.
 * [huggingface/lighteval](https://github.com/huggingface/lighteval) - Lighteval is your all-in-one toolkit for evaluating LLMs across multiple backends
 * [Yuyz0112/claude-code-reverse](https://github.com/Yuyz0112/claude-code-reverse) - A Tool to Visualize Claude Code's LLM Interactions
 * [gkamradt/needle-in-a-haystack](https://github.com/gkamradt/needle-in-a-haystack) - Doing simple retrieval from LLM models at various context lengths to measure accuracy
+* [neomundi-io/n8n-nodes-neomundi](https://github.com/neomundi-io/n8n-nodes-neomundi) - Compare recorded model observations between n8n workflow runs and trace changes to individual steps.
 
 ## User Interface
 
